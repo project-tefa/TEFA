@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voca Career Center</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <h1 class="logo">Voca Career Center</h1>
+      <nav>
+        <ul>
+          <li><a href="#" onclick="loadPage('home')">Home</a></li>
+          <li><a href="#" onclick="loadPage('peserta')">Database Peserta</a></li>
+          <li><a href="#" onclick="loadPage('jadwal')">Jadwal Pelatihan</a></li>
+          <li><a href="#" onclick="loadPage('mitra')">Mitra Industri</a></li>
+          <li><a href="#" onclick="loadPage('laporan')">Laporan Evaluasi</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="content" class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h2>Jumlah Peserta</h2>
+      <p>Berikut jumlah peserta yang mengikuti seminar VCC (Voca Career Center)</p>
+      <button onclick="loadPage('peserta')">Lihat Peserta</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Voca Career Center | Semua Hak Dilindungi</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
